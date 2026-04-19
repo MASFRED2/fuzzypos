@@ -1,0 +1,11 @@
+@media print
+{
+    * { font-size: 11pt; font-family: Arial;}
+  table { page-break-after:auto; }
+  tr    { page-break-inside:avoid; page-break-after:auto; }
+  td    { page-break-inside:avoid; page-break-after:auto; }
+  thead { display:table-header-group }
+  tfoot { display:table-footer-group }
+  .left { text-align: left;}
+  .right { text-align: right; }
+}

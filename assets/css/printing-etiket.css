@@ -1,0 +1,30 @@
+/* 
+    Document   : print
+    Created on : Dec 30, 2013, 11:09:26 AM
+    Description:
+        Purpose of the stylesheet follows.
+*/
+*, body { font-family: Tahoma; font-size: 12px; }
+body { width: 7.5cm; height: auto; height: 5cm }
+.brandstruk { font-size: 12px; text-transform: uppercase; font-weight: bold; border-bottom: 1px solid #000; }
+.brandstruk .detail { font-size: 12px; font-weight: normal; text-transform: inherit; }
+.space { height: 0.25cm; }
+.resep_dokter td { font-size: 12px; }
+table { text-transform: uppercase; }
+table td { font-size: 12px; }
+    @page {
+        size: landscape;
+        margin: 0 5mm 5mm 0;
+    }
+    @media print {
+        .page {
+            margin: 0;
+            border: initial;
+            border-radius: initial;
+            width: initial;
+            min-height: initial;
+            box-shadow: initial;
+            background: initial;
+            page-break-after: always;
+        }
+    }

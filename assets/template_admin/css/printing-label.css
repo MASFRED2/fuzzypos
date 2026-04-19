@@ -1,0 +1,21 @@
+/* 
+    Document   : print
+    Description:
+        Purpose of the stylesheet follows.
+*/
+*, body { font-family: Arial; }
+body { width: 6.5cm; height: auto;padding-top: 0.7cm;padding-left:0.4cm; }
+.border_area{
+        width: 6.3cm; height: 2.5cm;
+        border: 1px solid #000;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 2px;
+        display: table-cell;
+}
+
+table { text-transform: uppercase; }
+@page {
+    size: landscape;
+}
